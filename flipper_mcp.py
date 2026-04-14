@@ -404,5 +404,8 @@ def gpio_set_pull(flipper_name: str, pin: int, pull: str) -> str:
 # Entry point
 # ---------------------------------------------------------------------------
 
-if __name__ == "__main__":
+def main():
     mcp.run()
+
+if __name__ == "__main__":
+    main()
